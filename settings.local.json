@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where python *)",
+      "Bash(python -m pip show *)",
+      "PowerShell(& \"$env:LOCALAPPDATA\\venvs\\<NOME-DO-VENV>\\Scripts\\<ferramenta>.exe\" *)",
+      "Read(//c/Users/<USUARIO>/<PASTA FORA DO WORKSPACE QUE VOCE LE SEMPRE>//**)"
+    ]
+  },
+  "outputStyle": "Concise"
+}
